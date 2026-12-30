@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sahulat</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><a href="/"><b>Sahulat</b></a></header>
+<main><h1 id="title">Sahulat</h1><p id="about" class="muted"></p>
+<div id="app" hidden>
+<section><h2>New request</h2><form id="new"></form><p id="msg" role="status"></p></section>
+<section><h2>Track a request</h2><form id="track"><input id="ref" placeholder="Reference number" required><button>Check status</button></form><p id="found" role="status"></p></section>
+<section><h2>Staff dashboard</h2><form id="login"><input id="key" type="password" placeholder="Staff key" required><button>Open dashboard</button></form><p id="err" role="status"></p><div id="list" class="grid"></div></section>
+</div></main><script src="/app.js"></script></body></html>
